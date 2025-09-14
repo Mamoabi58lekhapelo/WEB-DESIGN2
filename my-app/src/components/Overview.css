@@ -1,0 +1,131 @@
+/* Page wrapper */
+.page {
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Page title */
+.page h1 {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
+    color: #1e293b;
+    position: relative;
+}
+
+.page h1::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 4px;
+    background: #4a90e2;
+    margin: 8px auto 0;
+    border-radius: 2px;
+}
+
+/* Stats grid - horizontal-friendly */
+.stats-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 2.5rem;
+}
+
+/* StatCard base */
+.stat-card {
+    flex: 1 1 220px;
+    min-width: 220px;
+    padding: 1.5rem;
+    border-radius: 12px;
+    color: #fff;
+    text-align: center;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+    transition: transform 0.2s ease-in-out;
+}
+
+.stat-card:hover {
+    transform: translateY(-4px);
+}
+
+.stat-card h3 {
+    font-size: 1rem;
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+}
+
+.stat-card p {
+    font-size: 2rem;
+    font-weight: 800;
+}
+
+/* Specific colors */
+.total-books {
+    background: linear-gradient(135deg, #4a90e2, #357abd);
+}
+
+.in-stock {
+    background: linear-gradient(135deg, #22c55e, #15803d);
+}
+
+.out-of-stock {
+    background: linear-gradient(135deg, #ef4444, #b91c1c);
+}
+
+.low-stock {
+    background: linear-gradient(135deg, #facc15, #ca8a04);
+    color: #1e293b;
+}
+
+/* Recent books - horizontal layout */
+.recent-books {
+    background: #fff;
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+.recent-books h2 {
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+    color: #1e293b;
+}
+
+.recent-books ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.recent-books li {
+    flex: 1 1 220px;
+    padding: 10px 1rem;
+    border-radius: 10px;
+    background: #f1f5f9;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.book-title {
+    font-weight: 600;
+    color: #4a90e2;
+}
+
+.quantity {
+    margin-left: 8px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: #16a34a;
+}
+
+.quantity.out-of-stock {
+    color: #dc2626;
+}

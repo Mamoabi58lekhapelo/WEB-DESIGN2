@@ -1,0 +1,111 @@
+/* Container */
+.table-container {
+  margin: 2rem auto;
+  padding: 1rem;
+  max-width: 1000px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  overflow-x: auto;
+}
+
+/* Empty message */
+.no-books {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #666;
+  margin-top: 2rem;
+  font-weight: 500;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 0.95rem;
+}
+
+/* Table Head */
+thead {
+  background: #4a90e2;
+  color: #fff;
+}
+
+th {
+  padding: 14px 12px;
+  text-align: left;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* Table Body */
+td {
+  padding: 12px;
+  border-bottom: 1px solid #e5e7eb;
+  color: #333;
+}
+
+tbody tr:hover {
+  background-color: #f9fafb;
+  transition: background 0.3s ease-in-out;
+}
+
+/* Status Tags */
+.status {
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.in-stock {
+  background: #e0f7ec;
+  color: #1a7f4b;
+}
+
+.low-stock {
+  background: #fff3cd;
+  color: #b7791f;
+}
+
+.out-of-stock {
+  background: #f8d7da;
+  color: #842029;
+}
+
+/* Action Buttons */
+.action-buttons {
+  display: flex;
+  gap: 8px;
+}
+
+button {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+/* Edit button */
+button:first-child {
+  background: #4a90e2;
+  color: white;
+}
+
+button:first-child:hover {
+  background: #357ab7;
+}
+
+/* Delete button */
+.delete-btn {
+  background: #e74c3c;
+  color: white;
+}
+
+.delete-btn:hover {
+  background: #c0392b;
+}

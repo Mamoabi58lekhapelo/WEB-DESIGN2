@@ -1,0 +1,20 @@
+/* Very small styles so layout looks okay */
+:root { --bg: #f7f8fb; --panel: #ffffff; --muted: #6b7280; }
+
+* { box-sizing: border-box; }
+html,body,#root { height: 100%; margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; background: var(--bg); color:#111827; }
+
+.app { display: flex; min-height: 100vh; }
+.sidebar { width: 250px; background: var(--panel); border-right: 1px solid #e6e9ee; padding: 20px; }
+.main { flex: 1; padding: 24px; overflow:auto; }
+
+/* tiny helper */
+.logo { display:flex; gap:12px; align-items:center; margin-bottom:16px; }
+.logo .badge { width:40px; height:40px; background:#0f172a; color:white; border-radius:8px; display:grid; place-items:center; font-weight:700; }
+
+/* nav */
+.nav button { display:block; width:100%; text-align:left; padding:10px; border-radius:8px; border:0; background:transparent; cursor:pointer; margin-bottom:8px; color: #374151; }
+.nav button.active { background:#f1f5f9; font-weight:600; color:#111827; }
+
+/* small card */
+.card { background: var(--panel); border-radius:10px; padding:12px; box-shadow: 0 1px 3px rgba(0,0,0,0.06); margin-bottom:12px; }
